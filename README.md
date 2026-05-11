@@ -29,7 +29,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/desktop-lens.git
+   git clone https://github.com/albertjaison18/desktop-lens.git
    cd desktop-lens/desktop_lens
    ```
 
